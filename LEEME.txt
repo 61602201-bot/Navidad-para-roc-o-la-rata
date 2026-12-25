@@ -1,0 +1,22 @@
+UNA NAVIDAD PARA ROCÍO 2026 - proyecto completo
+
+Abre index.html con un servidor web o súbelo a cualquier hosting (la carpeta "media" debe quedar junto a index.html).
+Para ver los videos y escuchar la música desde tu computadora conviene abrirlo con un servidor local
+(por ejemplo: python3 -m http.server dentro de esta carpeta, y entrar a http://localhost:8000).
+
+ARCHIVOS EN media/ (y su nombre original)
+baile1.mp4     <- video_bailando_tiktoks_1.mp4
+baile2.mp4     <- videos_bailando_jintos_2.mp4
+baile3.mp4     <- videos_bailando_juntos_3.mp4
+baile4.mp4     <- videos_bailando_juntos_4.mp4
+ojos1.mp4      <- ojos_juntos_1.mp4
+ojos2.mp4      <- ojos_juntos_2.mp4
+ojos3.mp4      <- ojos_juntos_3.mp4
+rocio.jpg      <- fotografia_principal_de_rocio.jpeg
+villancico.mp3 <- villancico_para_Karhuaki.mp3
+bachata.mp3    <- Chayanne_-_Bailando_Bachata__Letra_.mp3
+(Enlace original de la canción, Bailando_Bachata.url: https://open.spotify.com/album/6NthM7pMQaf9oO8KO4zrNe)
+Los archivos están copiados sin modificar.
+
+AUDIO: no hay música de fondo. El villancico (villancico.mp3) suena solo cuando Rocío toca su esfera con listón rojo y blanco;
+la bachata (bachata.mp3) tiene su propia esfera dorada. Cada una tiene su reproductor y nunca suenan a la vez.
